@@ -1,1 +1,17 @@
-
+:root {
+--color-scheme: dark;
+--bg: #080d17; --panel: #0d1523; --border: #26354b; --muted: #91a0b7; --text: #edf3ff; --green: #29d6a0; --red: #ff657a; --blue: #79a8ff; --amber: #f5c66b }
+बॉक्स-sizing: border-box;
+body {
+margin: 0;
+background: radial-gradient(ellipse at 12% 0, #182943 0%, transparent 100%);
+color: var(--text);
+font: 14px/1.5 Inter, system-ui, sans-serif;
+}
+.topbar {
+display: flex;
+align-items: center;
+gap: 14px;
+padding: 22px max(18px, calc((100% - 1240px)/2));
+border-bottom: 1px solid var(--border);
+  }
