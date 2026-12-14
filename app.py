@@ -4,7 +4,7 @@ import pandas as pd
 from strategy import Config, evaluate, backtest
 from paper import PaperAccount
 
-telebot.TeleBot('9231995187:AAFBFGuibT-AGaGreCAoAbgnRy60J6SNQzY')
+bot = telebot.TeleBot('9231995187:AAFBFGuibT-AGaGreCAoAbgnRy60J6SNQzY')
 CFG = Config()
 PAPER = PaperAccount(stake=1.0, payout=CFG.payout, expiry_candles=CFG.expiry_candles)
 # Keep the supplied symbol as-is until the user verifies it.
@@ -110,3 +110,4 @@ def health():
 if __name__ == "__main__":
     # Local development only. For deployment, use gunicorn/waitress and disable debug.
     app.run(host="0.0.0.0", port=5000, debug=False)
+bot.infinity_polling()'
