@@ -34,14 +34,8 @@ def read_candles(file) -> pd.DataFrame:
         raise ValueError("Invalid OHLC row: high must be the largest price.")
     if (df["low"] > df[["open", "close", "high"]].min(axis=1)).any():
         raise ValueError("Invalid OHLC row: low must be the smallest price.")
-    return df
-
-@app.get("/")
 def home():
     return render_template("index.html", pairs=PAIRS)
-
-@app.get("/api/status")
-def api_status():
     rows = []
     for pair in PAIRS:
         df = DATA.get(pair)
