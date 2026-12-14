@@ -1,12 +1,10 @@
 from __future__ import annotations
-from flask import Flask, jsonify, render_template, request
+import telebot 
 import pandas as pd
 from strategy import Config, evaluate, backtest
 from paper import PaperAccount
 
-app = Flask(__name__)
-app.config["MAX_CONTENT_LENGTH"] = 12 * 1024 * 1024
-
+telebot.TeleBot('9231995187:AAFBFGuibT-AGaGreCAoAbgnRy60J6SNQzY')
 CFG = Config()
 PAPER = PaperAccount(stake=1.0, payout=CFG.payout, expiry_candles=CFG.expiry_candles)
 # Keep the supplied symbol as-is until the user verifies it.
