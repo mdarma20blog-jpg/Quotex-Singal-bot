@@ -4,8 +4,8 @@ import pandas as pd
 from strategy import Config, evaluate, backtest
 from paper import PaperAccount
 
-bot = telebot.TeleBot(9231995187:AAGz21jooZROqcwTp6F8CSQ5-hlDdEI6KgI)
-CFG = Config()
+bot = telebot.TeleBot('9231995187:AAGz21jooZROqcwTp6F8CSQ5-hlDdEI6KgI)
+CFG = Config() 
 PAPER = PaperAccount(stake=1.0, payout=CFG.payout, expiry_candles=CFG.expiry_candles)
 # Keep the supplied symbol as-is until the user verifies it.
 PAIRS = [
